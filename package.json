@@ -78,9 +78,6 @@
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.8",
 		"@rollup/plugin-swc": "^0.4.1",
-		"@secretlint/secretlint-formatter-sarif": "^13.0.4",
-		"@secretlint/secretlint-rule-no-dotenv": "^13.0.4",
-		"@secretlint/secretlint-rule-preset-recommend": "^13.0.4",
 		"@swc-node/register": "^1.12.1",
 		"@swc/core": "^1.15.47",
 		"@types/mocha": "^10.0.10",
@@ -89,7 +86,7 @@
 		"@types/which": "^3.0.4",
 		"@vscode/test-cli": "^0.0.15",
 		"@vscode/test-electron": "^3.1.0",
-		"@vscode/vsce": "^3.9.2",
+		"@vscode/vsce": "^4.1.1",
 		"callable-instance": "^2.0.0",
 		"concurrently": "^10.0.4",
 		"husky": "^9.1.7",
